@@ -1,0 +1,28 @@
+# Keil build output
+Objects/
+Listings/
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.o
+*.d
+*.crf
+*.dep
+*.htm
+*.lnp
+*.sct
+*.bak
+*.uvguix.*
+*.uvgui.*
+JLinkLog.txt
+
+# Host test build
+firmware/test/build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.csv
